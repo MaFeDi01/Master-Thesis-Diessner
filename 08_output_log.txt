@@ -1,0 +1,76 @@
+In-sample MAE 27.3 GWh, mean abs. deviation 3.4%
+Acceptance rates: [0.38, 0.38, 0.38, 0.39]
+Parameter     LSQ  LSQ_SE  Post_median  Post_P5  Post_P95  R_hat
+       C0 163.538  15.082      160.708  145.905   182.300  1.001
+       a0   8.513   1.262        8.746    7.133    10.493  1.000
+        g   0.066   0.008        0.065    0.054     0.075  1.000
+   a_post  23.127   3.652       23.166   16.945    29.406  1.003
+      tau   6.982   2.535        7.501    4.041    10.477  1.001
+     Umax   0.881   0.084        0.897    0.783     0.989  1.001
+2025Q4 IT capacity: LSQ 1,204 MW, posterior median 1,203 MW [90%: 1,125-1,288] vs KPMG (2026) 1,543 MW
+2025Q4 utilisation: LSQ 75.5%, posterior median 75.6% [90%: 70.6%-80.8%]
+  anchor 2019Q2: 471 MW, model 449 MW
+  anchor 2020Q1: 540 MW, model 539 MW
+  anchor 2020Q3: 630 MW, model 610 MW
+  anchor 2021Q1: 682 MW, model 690 MW
+  anchor 2023Q2: 955 MW, model 972 MW
+  anchor 2024Q4: 1,062 MW, model 1,111 MW
+MAE_sim        92.37
+MAE_arima      51.28
+MAE_combo      61.08
+cov80_sim       0.72
+cov80_arima     0.60
+CRPS_sim       56.06
+CRPS_arima     37.27
+MAE_sim - MAE_arima: +41.1, fixed-m p = 0.190
+MAE_combo - MAE_arima: +9.8, fixed-m p = 0.396
+CRPS_sim - CRPS_arima: +18.8, fixed-m p = 0.151
+       Model  folds  coverage_model  coverage_conformal  width_model  width_conformal
+  Simulation     10            0.72                0.85       207.30           415.43
+ARIMA(2,2,2)     10            0.55                0.92       123.14           218.19
+         Scenario   P10   P50   P90  effect_P10  effect_P50  effect_P90  SD_effect_CRN  SD_effect_independent  P_gt_10  P_gt_12  P_gt_14
+S0 Counterfactual  8.82  9.25  9.61        0.00        0.00        0.00           0.00                   0.43     0.00     0.00     0.00
+   S1 Restrictive 10.29 10.93 11.49        1.11        1.67        2.25           0.43                   0.54     0.98     0.00     0.00
+          S2 Base 12.04 12.74 13.42        2.77        3.48        4.25           0.56                   0.59     1.00     0.92     0.00
+          S3 Open 13.84 14.53 15.26        4.48        5.27        6.18           0.65                   0.61     1.00     1.00     0.82
+         Scenario  80% rule  DC_TWh  DC_share_pct  RES_pct  CO2_location_Mt  CO2_2026_30_pct_ceiling  extra_CO2_vs_S0_Mt  avg_load_MW  water_ML  P_share_gt_30
+S0 Counterfactual     False    9.25         24.83    55.53             1.37                    37.16                0.00      1055.96   5716.33           0.00
+S0 Counterfactual      True    9.25         24.83    55.53             1.37                    37.16                0.00      1055.96   5716.33           0.00
+   S1 Restrictive     False   10.93         28.08    53.13             1.61                    39.96                0.71      1247.58   6755.23           0.02
+   S1 Restrictive      True   10.93         28.08    56.26             1.61                    39.96                0.19      1247.58   6755.23           0.02
+          S2 Base     False   12.74         31.28    50.76             1.88                    43.16                1.48      1453.83   7885.97           0.87
+          S2 Base      True   12.74         31.28    56.73             1.88                    43.16                0.45      1453.83   7885.97           0.87
+          S3 Open     False   14.53         34.21    48.60             2.15                    46.15                2.25      1658.39   9012.51           1.00
+          S3 Open      True   14.53         34.21    57.44             2.15                    46.15                0.66      1658.39   9012.51           1.00
+TWh 2030 (S2)
+  Input  Spearman  PAWN
+u_share     0.928 0.505
+eff_new     0.180 0.073
+u_add26     0.155 0.058
+      g    -0.144 0.058
+ a_post     0.143 0.054
+     a0     0.087 0.040
+     C0    -0.066 0.038
+   Umax     0.054 0.040
+extra CO2 (S2, no rule)
+       Input  Spearman  PAWN
+     u_share     0.734 0.306
+eta_marginal    -0.474 0.177
+         tau    -0.386 0.125
+        Umax    -0.351 0.110
+          C0     0.332 0.125
+          a0    -0.302 0.106
+      a_post     0.239 0.066
+           g     0.209 0.077
+extra CO2 (S2, 80% rule)
+       Input  Spearman  PAWN
+eta_marginal    -0.496 0.193
+     u_share     0.484 0.181
+         tau    -0.446 0.147
+     u_add26     0.436 0.162
+      a_post     0.429 0.121
+        Umax    -0.413 0.138
+          C0     0.377 0.143
+          a0    -0.276 0.100
+S2: > 12 TWh in 2030: base rate 92%, coverage 100%, density 92%
+S2: > 30% of national demand: base rate 87%, coverage 100%, density 87%
