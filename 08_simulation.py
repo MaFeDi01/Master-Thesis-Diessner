@@ -210,7 +210,10 @@ CR["g_grid_2030"] = rng.uniform(100, 197, N_SIM)                # g CO2/kWh; low
 CR["eta_marginal"] = rng.uniform(0.40, 0.55, N_SIM)             # OCGT 35-42%, CCGT 52-60% (Seebregts, 2010, IEA-ETSAP E02)
 CR["res_2030"] = rng.uniform(0.52, 0.59, N_SIM)                 # EPA projections (May 2026) of RES-E share 2030
 CR["g_other"] = rng.uniform(0.01, 0.03, N_SIM)                  # ASSUMPTION: growth of other demand p.a.
-CR["water_int"] = rng.uniform(9, 17, N_SIM) * 365 / DC_2025     # ML per TWh: 9-17 ML/day for 57 sites, Uisce Eireann
+# Water from the public supply, 57 sites (Uisce Eireann via O'Carroll, TheJournal.ie, Aug 2026): 276 ML in Jan-Apr
+# and 514 ML in May-Jul 2026, i.e. 2.3-5.6 ML/day. The article's "9 and 17 ML per day" do not match its own
+# totals and are not used. Public supply only (wells excluded), so the values are a lower bound.
+CR["water_int"] = rng.uniform(2.3, 5.6, N_SIM) * 365 / DC_2025   # ML per TWh
 #   via The Journal (Aug 2026); grey literature, metered sites only
 CR["dummy"] = rng.uniform(size=N_SIM)                           # reference input for sensitivity
 
