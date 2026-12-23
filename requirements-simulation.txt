@@ -1,0 +1,8 @@
+# Exact versions with which 08_simulation.py and 13_survey.py reproduce every reported value
+# (Python 3.13). Install with: pip install -r requirements-simulation.txt
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+openpyxl==3.1.5

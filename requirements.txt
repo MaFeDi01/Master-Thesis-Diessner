@@ -1,0 +1,19 @@
+# Versions of the run reported in the thesis (Google Colab, Python 3.13, T4 GPU, 23 December 2026).
+# Full list: requirements_colab_freeze.txt. 08 and 13 alone: requirements-simulation.txt.
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.16.3
+statsmodels==0.15.0
+pmdarima==2.1.1
+scikit-learn==1.6.1
+matplotlib==3.10.0
+openpyxl==3.1.5
+requests==2.34.2
+neuralforecast==3.4.1
+utilsforecast==0.2.17
+pytorch-lightning==2.6.6
+torch==2.14.1  # cu130 build in Colab
+huggingface_hub==1.33.0
+chronos-forecasting==3.0.0
+timesfm==3.0.2
+arch==9.0.0
