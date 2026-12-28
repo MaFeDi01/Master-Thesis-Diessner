@@ -1,0 +1,11 @@
+Comparison,dMAE,p_fixed_m,p_hln,p_bootstrap
+"Chronos-2 - ARIMA(2,2,2)",33.31,0.03,0.005,0.0
+"Chronos-2 + CapEx - ARIMA(2,2,2)",39.71,0.009,0.0,0.0
+"TimesFM 3.0 - ARIMA(2,2,2)",11.593,0.571,0.692,0.302
+"TimesFM 3.0 + CapEx - ARIMA(2,2,2)",56.906,0.039,0.015,0.0
+Chronos-2 - ETS,31.928,0.021,0.002,0.0
+Chronos-2 + CapEx - ETS,38.328,0.007,0.001,0.0
+TimesFM 3.0 - ETS,10.211,0.546,0.681,0.307
+TimesFM 3.0 + CapEx - ETS,55.524,0.038,0.018,0.0
+Chronos-2 + CapEx - Chronos-2,6.4,0.329,0.424,0.144
+TimesFM 3.0 + CapEx - TimesFM 3.0,45.313,0.155,0.272,0.001

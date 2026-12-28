@@ -1,0 +1,8 @@
+driver,share_selecting,model_input,PAWN_TWh_S2,above_dummy,note
+Share of contracted connection capacity actually energised,0.5,share_sv,0.40545000000000003,True,
+Ramp-up speed of newly connected sites,0.5,tau,0.11529999999999999,True,
+Utilisation of existing sites,0.5,Umax,0.1146599202392821,True,
+Growth of AI workloads,0.5,a_post,0.05465000000000003,True,
+Electricity prices and other operating costs,0.5,,,,not in the model
+"Efficiency gains (cooling, PUE, hardware)",0.25,eff_new,0.046249999999999986,True,
+On-site generation and renewable requirements,0.25,,,,affects RES share and CO2 only

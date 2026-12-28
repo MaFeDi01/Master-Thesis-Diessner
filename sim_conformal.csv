@@ -1,0 +1,3 @@
+Model,folds,coverage_model,coverage_conformal,width_model,width_conformal
+Simulation,10,0.725,0.85,207.30019309577906,415.42853867027344
+"ARIMA(2,2,2)",10,0.55,0.925,123.14299614914732,218.1894554451047

@@ -1,0 +1,126 @@
+In-sample MAE 27.1 GWh, mean abs. deviation 3.5%
+Acceptance rates: [0.37, 0.38, 0.37, 0.39]
+Parameter     LSQ  LSQ_SE  Post_median  Post_P5  Post_P95  R_hat
+       C0 164.693  17.435      162.364  146.527   187.479  1.001
+       a0   9.178   1.471        9.346    7.503    11.360  1.002
+        g   0.066   0.009        0.065    0.054     0.076  1.002
+   a_post  21.344   4.176       21.477   14.721    28.910  1.002
+      tau   8.170   2.998        8.604    4.561    11.861  1.001
+     Umax   0.880   0.095        0.892    0.765     0.988  1.001
+2025Q4 IT capacity: LSQ 1,223 MW, posterior median 1,224 MW [90%: 1,139-1,326] vs KPMG (2026) 1,543 MW
+2025Q4 utilisation: LSQ 74.4%, posterior median 74.3% [90%: 68.6%-79.8%]
+  anchor 2019Q2: 518 MW, model 471 MW
+  anchor 2020Q1: 540 MW, model 567 MW
+  anchor 2020Q3: 630 MW, model 643 MW
+  anchor 2021Q1: 750 MW, model 729 MW
+  anchor 2023Q2: 1,051 MW, model 1,009 MW
+  anchor 2024Q4: 1,062 MW, model 1,137 MW
+MAE_sim        92.49
+MAE_arima      51.28
+MAE_combo      61.09
+cov80_sim       0.69
+cov80_arima     0.60
+CRPS_sim       55.79
+CRPS_arima     37.27
+MAE_sim - MAE_arima: +41.2, fixed-m p = 0.152
+MAE_combo - MAE_arima: +9.8, fixed-m p = 0.375
+CRPS_sim - CRPS_arima: +18.5, fixed-m p = 0.102
+       Model  folds  coverage_model  coverage_conformal  width_model  width_conformal
+  Simulation     10            0.65                0.82       213.90           387.07
+ARIMA(2,2,2)     10            0.55                0.92       123.14           218.19
+Pipeline unit: mixed
+Pipeline accounting: net
+Headroom of existing contracts (MW), median and 90% range: [329. 256. 422.]
+Inputs replaced by the expert survey: ['add26', 'eta', 'share']
+         Scenario   P10   P50   P90  effect_P10  effect_P50  effect_P90  SD_effect_CRN  SD_effect_independent  P_gt_10  P_gt_12  P_gt_14
+S0 Counterfactual  8.88  9.32  9.72        0.00        0.00        0.00           0.00                   0.45     0.01     0.00      0.0
+   S1 Restrictive  9.11  9.53  9.88        0.04        0.17        0.41           0.16                   0.44     0.05     0.00      0.0
+          S2 Base  9.94 10.47 11.03        0.59        1.12        1.82           0.47                   0.53     0.87     0.00      0.0
+          S3 Open 11.39 11.99 12.66        1.94        2.67        3.51           0.61                   0.58     1.00     0.49      0.0
+         Scenario         80% rule  DC_TWh  DC_share_pct  RES_pct  CO2_location_Mt  CO2_2026_30_pct_ceiling  extra_CO2_vs_S0_Mt  avg_load_MW  water_ML  P_share_gt_30
+S0 Counterfactual             none    9.32         24.98    55.53             1.38                    37.31                0.00      1063.46   1747.18           0.00
+S0 Counterfactual   CRU scope 2030    9.32         24.98    55.53             1.38                    37.31                0.00      1063.46   1747.18           0.00
+S0 Counterfactual full (potential)    9.32         24.98    55.53             1.38                    37.31                0.00      1063.46   1747.18           0.00
+   S1 Restrictive             none    9.53         25.39    55.23             1.41                    37.76                0.08      1087.82   1787.92           0.00
+   S1 Restrictive   CRU scope 2030    9.53         25.39    55.23             1.41                    37.76                0.08      1087.82   1787.92           0.00
+   S1 Restrictive full (potential)    9.53         25.39    55.36             1.41                    37.76                0.06      1087.82   1787.92           0.00
+          S2 Base             none   10.47         27.26    53.87             1.55                    39.74                0.49      1194.85   1969.21           0.00
+          S2 Base   CRU scope 2030   10.47         27.26    53.87             1.55                    39.74                0.49      1194.85   1969.21           0.00
+          S2 Base full (potential)   10.47         27.26    55.08             1.55                    39.74                0.30      1194.85   1969.21           0.00
+          S3 Open             none   11.99         30.04    51.79             1.78                    42.08                1.17      1368.97   2260.27           0.51
+          S3 Open   CRU scope 2030   11.99         30.04    51.79             1.78                    42.08                1.17      1368.97   2260.27           0.51
+          S3 Open full (potential)   11.99         30.04    56.07             1.78                    42.08                0.42      1368.97   2260.27           0.51
+            marginal supply  g CO2/kWh (median)  extra CO2 S2, rule as in 2030 (Mt)  extra CO2 S2, rule in full (Mt)
+                 gas (base)              436.78                                0.49                              0.3
+half gas, half grid average              294.01                                0.33                              0.2
+          grid average 2030              148.13                                0.16                              0.1
+extra demand S2 vs S0 (TWh)                            1.12
+of which cohorts from 2027 (TWh)                       0.54
+of which 2026 additions (TWh)                          0.54
+share of extra demand covered by the full rule (%)    39.50
+CO2 reduction by the full rule (%)                    39.76
+TWh 2030 (S2)
+   Input  Spearman  PAWN
+share_sv     0.878 0.459
+  k_pipe     0.272 0.108
+    Umax     0.244 0.103
+      C0    -0.239 0.116
+     tau     0.230 0.105
+      a0     0.166 0.078
+  a_post    -0.155 0.052
+add26_sv     0.136 0.057
+extra CO2 (S2, no rule)
+   Input  Spearman  PAWN
+share_sv     0.784 0.346
+      a0    -0.394 0.137
+     tau    -0.376 0.127
+       g     0.368 0.126
+    Umax    -0.344 0.116
+      C0     0.343 0.105
+  k_pipe     0.236 0.094
+add26_sv     0.126 0.073
+extra CO2 (S2, full rule)
+       Input  Spearman  PAWN
+    add26_sv     0.780 0.337
+    share_sv     0.421 0.157
+          a0    -0.251 0.086
+         tau    -0.242 0.096
+           g     0.227 0.081
+        Umax    -0.214 0.069
+          C0     0.212 0.075
+eta_marginal    -0.152 0.052
+                                                    driver  share_selecting model_input  PAWN_TWh_S2 above_dummy                           note
+Share of contracted connection capacity actually energised             0.50    share_sv        0.459        True                               
+                    Ramp-up speed of newly connected sites             0.50         tau        0.105        True                               
+                             Utilisation of existing sites             0.50        Umax        0.103        True                               
+                                    Growth of AI workloads             0.50      a_post        0.052        True                               
+              Electricity prices and other operating costs             0.50         NaN          NaN         NaN               not in the model
+                 Efficiency gains (cooling, PUE, hardware)             0.25     eff_new        0.044        True                               
+             On-site generation and renewable requirements             0.25         NaN          NaN         NaN affects RES share and CO2 only
+PAWN of the dummy input: 0.019; top-3 overlap experts/model: 3 of 3
+                     median, literature inputs  median, expert inputs  difference of medians (same draws)  lowest median, one expert left out  highest median, one expert left out
+S2 in 2030 (median)                                                                                                                                                               
+TWh_2030                                 10.56                  10.47                               -0.09                               10.38                                10.57
+extra_CO2_Mt                              0.52                   0.49                               -0.03                                0.45                                 0.53
+             S2 in 2030, ML    P10    P50     P90
+ public supply (literature) 1317.0 1969.0  2619.0
+all on-site water (experts)  872.0 2348.0 15288.0
+S2: TWh 2030 above its P90 (11.03): base rate 10%, coverage 40%, density 80%
+  C0: 137 to 187
+  a_post: 7.92 to 25.1
+  Umax: 0.813 to 1
+  share_sv: 64% of the 1,153 MW (741 MW) to 75% of the 1,153 MW (868 MW)
+  eta_marginal: 0.425 to 0.486
+S2: extra CO2 above its P90 (0.80 Mt): base rate 10%, coverage 38%, density 80%
+  C0: 164 to 206
+  a0: 5.97 to 9.07
+  g: 0.0638 to 0.0869
+  tau: 1.59 to 7.2
+  share_sv: 60% of the 1,153 MW (695 MW) to 75% of the 1,153 MW (868 MW)
+          from      to             instrument  median_A  median_B  rel_diff_median_pct  P_gt_5pct  P_gt_10pct  P_gt_20pct
+S1 Restrictive S2 Base Renewable volume (TWh)     0.000     0.436                  NaN      0.834       0.830       0.826
+S1 Restrictive S2 Base      Average load (MW)  1087.822  1194.852                9.654      0.845       0.477       0.039
+       S2 Base S3 Open Renewable volume (TWh)     0.436     1.707              288.655      0.998       0.996       0.992
+       S2 Base S3 Open      Average load (MW)  1194.852  1368.973               14.438      0.959       0.774       0.200
+S1 Restrictive S3 Open Renewable volume (TWh)     0.000     1.707                  inf      1.000       1.000       1.000
+S1 Restrictive S3 Open      Average load (MW)  1087.822  1368.973               26.744      1.000       0.999       0.848
